@@ -1,0 +1,65 @@
+L'identifiant : 1
+Le nom : EL MESSAOUDI
+Le prenom : FATIMA
+L'age : 20 ans
+Le nom de module : JAVA SCRIPT->15.00
+Le nom de module : C AVANCEE->12.00
+Le nom de module : PHP->12.00
+END
+L'identifiant : 2
+Le nom : El Idrissi
+Le prenom : Amina
+L'age : 20 ans
+Le nom de module : PHP->13.00
+Le nom de module : JAVA SCRIPT->9.50
+Le nom de module : C AVANCEE->17.00
+Le nom de module : PHP->18.00
+END
+L'identifiant : 3
+Le nom : El bennani
+Le prenom : Souad
+L'age : 20 ans
+Le nom de module : JAVA SCRIPT->7.50
+Le nom de module : C AVANCEE->7.50
+Le nom de module : PHP->8.00
+END
+L'identifiant : 4
+Le nom : Fezzaga
+Le prenom : Mohssin
+L'age : 21 ans
+Le nom de module : JAVA SCRIPT->12.50
+Le nom de module : C AVANCEE->11.00
+Le nom de module : PHP->11.00
+END
+L'identifiant : 5
+Le nom : El allaoui
+Le prenom : Mohamed
+L'age : 23 ans
+Le nom de module : C AVANCEE->12.00
+Le nom de module : JAVA SCRIPT->6.00
+Le nom de module : PHP->7.00
+END
+L'identifiant : 6
+Le nom : Essahli
+Le prenom : Dina
+L'age : 21 ans
+Le nom de module : JAVA SCRIPT->14.00
+Le nom de module : C AVANCEE->14.25
+Le nom de module : PHP->14.00
+END
+L'identifiant : 7
+Le nom : Allami
+Le prenom : Alae
+L'age : 21 ans
+Le nom de module : JAVA SCRIPT->13.25
+Le nom de module : C AVANCEE->10.50
+Le nom de module : PHP->13.00
+END
+L'identifiant : 8
+Le nom : Fezzaga
+Le prenom : chaimae
+L'age : 21 ans
+Le nom de module : PHP->11.00
+Le nom de module : JAVA SCRIPT->7.50
+Le nom de module : C AVANCEE->12.00
+END
